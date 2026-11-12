@@ -28,3 +28,6 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project architecture
+- Keep the public portfolio as a single content route at `/`; it presents the CV as one scannable professional profile rather than splitting the experience across unrelated pages.
