@@ -74,7 +74,7 @@
 
 :root {
   --radius: 0.625rem;
-  --background: oklch(0.985 0.008 225);
+  --background: oklch(0.17 0.04 238);
   --foreground: oklch(0.22 0.045 238);
   --card: oklch(0.998 0.003 220);
   --card-foreground: oklch(0.22 0.045 238);
@@ -178,6 +178,27 @@
 .portfolio-hero {
   background-color: var(--primary);
   color: var(--primary-foreground);
+}
+
+.portfolio-page {
+  background-color: var(--background);
+}
+
+.portfolio-header,
+.portfolio-surface {
+  background-color: var(--card);
+}
+
+.portfolio-intro {
+  background: linear-gradient(135deg, var(--secondary), var(--background) 72%);
+}
+
+.portfolio-artwork {
+  background-color: var(--primary);
+}
+
+.portfolio-callout {
+  background-color: var(--secondary);
 }
 
 .portfolio-rule {
