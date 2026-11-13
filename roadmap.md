@@ -1,0 +1,1 @@
+- [x] Change the portfolio page background to a deeper Ocean Deep palette, preserve text contrast, and verify the current preview.

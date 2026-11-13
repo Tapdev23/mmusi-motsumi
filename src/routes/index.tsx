@@ -154,8 +154,8 @@ export const Route = createFileRoute("/")({
 
 function Portfolio() {
   return (
-    <main className="min-h-screen bg-background text-foreground">
-      <header className="portfolio-container flex min-h-20 items-center justify-between border-b portfolio-rule">
+    <main className="portfolio-page min-h-screen bg-background text-foreground">
+      <header className="portfolio-header portfolio-container flex min-h-20 items-center justify-between border-b portfolio-rule">
         <a href="#top" className="flex items-center gap-3" aria-label="Mmusi Motsumi, home">
           <span className="flex size-10 items-center justify-center rounded-full bg-primary text-sm font-semibold text-primary-foreground">
             MM
@@ -176,7 +176,7 @@ function Portfolio() {
         </a>
       </header>
 
-      <section id="top" className="portfolio-container portfolio-grid py-12 md:py-20">
+      <section id="top" className="portfolio-intro portfolio-container portfolio-grid py-12 md:py-20">
         <div className="flex flex-col justify-center">
           <p className="mb-5 flex items-center gap-2 text-xs font-semibold uppercase text-primary">
             <span className="size-2 rounded-full bg-accent" />
@@ -214,7 +214,7 @@ function Portfolio() {
         </div>
 
         <div className="flex flex-col justify-center">
-          <div className="overflow-hidden border portfolio-rule bg-card">
+          <div className="portfolio-artwork overflow-hidden border portfolio-rule">
             <img
               src={pipelineArtwork}
               alt="An illustrated cloud data pipeline connecting servers, quality checks, and organized data stores"
@@ -232,7 +232,7 @@ function Portfolio() {
       </section>
 
       <section className="portfolio-hero">
-        <div className="portfolio-container grid gap-8 py-9 sm:grid-cols-3">
+        <div className="portfolio-container grid gap-8 py-9 sm:grid-cols-2 lg:grid-cols-3">
           <Metric value="50%" label="lower operating costs after an AWS analytics migration" />
           <Metric value="50%" label="faster troubleshooting with a practical technical guide" />
           <Metric value="1st place" label="IEEE robotics competition, among 45+ institutions" />
@@ -265,7 +265,7 @@ function Portfolio() {
         </div>
       </section>
 
-      <section id="work" className="border-y portfolio-rule bg-card">
+      <section id="work" className="portfolio-surface border-y portfolio-rule">
         <div className="portfolio-container py-16 md:py-24">
           <div className="portfolio-grid">
             <div className="md:sticky md:top-8 md:self-start">
