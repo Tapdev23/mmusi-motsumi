@@ -155,7 +155,8 @@ export const Route = createFileRoute("/")({
 function Portfolio() {
   return (
     <main className="portfolio-page min-h-screen bg-background text-foreground">
-      <header className="portfolio-header portfolio-container flex min-h-20 items-center justify-between border-b portfolio-rule">
+      <header className="portfolio-header border-b portfolio-rule">
+        <div className="portfolio-container flex min-h-20 items-center justify-between">
         <a href="#top" className="flex items-center gap-3" aria-label="Mmusi Motsumi, home">
           <span className="flex size-10 items-center justify-center rounded-full bg-primary text-sm font-semibold text-primary-foreground">
             MM
@@ -174,9 +175,11 @@ function Portfolio() {
           <Mail size={16} aria-hidden="true" />
           <span>Get in touch</span>
         </a>
+        </div>
       </header>
 
-      <section id="top" className="portfolio-intro portfolio-container portfolio-grid py-12 md:py-20">
+      <section id="top" className="portfolio-intro">
+        <div className="portfolio-container portfolio-grid py-12 md:py-20">
         <div className="flex flex-col justify-center">
           <p className="mb-5 flex items-center gap-2 text-xs font-semibold uppercase text-primary">
             <span className="size-2 rounded-full bg-accent" />
@@ -228,6 +231,7 @@ function Portfolio() {
             <Check className="mt-1 shrink-0 text-primary" size={16} />
             <p>Thoughtful review at every step—from source data to reliable delivery.</p>
           </div>
+        </div>
         </div>
       </section>
 
