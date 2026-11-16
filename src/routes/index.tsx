@@ -235,7 +235,7 @@ function Portfolio() {
         </div>
       </section>
 
-      <section className="portfolio-hero">
+      <section className="border-y portfolio-rule">
         <div className="portfolio-container grid gap-8 py-9 sm:grid-cols-2 lg:grid-cols-3">
           <Metric value="50%" label="lower operating costs after an AWS analytics migration" />
           <Metric value="50%" label="faster troubleshooting with a practical technical guide" />
@@ -339,8 +339,8 @@ function Portfolio() {
 function Metric({ value, label }: { value: string; label: string }) {
   return (
     <div className="flex items-start gap-4">
-      <p className="portfolio-display shrink-0 text-3xl leading-tight">{value}</p>
-      <p className="max-w-48 pt-1 text-sm leading-6 opacity-85">{label}</p>
+      <p className="portfolio-display shrink-0 text-3xl leading-tight text-primary">{value}</p>
+      <p className="max-w-48 pt-1 text-sm leading-6 text-muted-foreground">{label}</p>
     </div>
   );
 }
