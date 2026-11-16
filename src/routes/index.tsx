@@ -12,7 +12,7 @@ import {
   ShieldCheck,
   Sparkles,
 } from "lucide-react";
-import pipelineArtwork from "@/assets/data-pipeline-portfolio.jpg";
+import pipelineArtwork from "@/assets/abstract-data-flow.jpg";
 
 const experience = [
   {
@@ -217,11 +217,11 @@ function Portfolio() {
           <div className="portfolio-artwork overflow-hidden border portfolio-rule">
             <img
               src={pipelineArtwork}
-              alt="An illustrated cloud data pipeline connecting servers, quality checks, and organized data stores"
-              width={1200}
-              height={1008}
+              alt="Abstract flowing streams of teal light representing data in motion on a deep navy background"
+              width={1024}
+              height={1024}
               fetchPriority="high"
-              className="block aspect-[6/5] w-full object-cover"
+              className="block aspect-square w-full object-cover"
             />
           </div>
           <div className="mt-4 flex items-start gap-3 text-sm leading-6 text-muted-foreground">
